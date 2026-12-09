@@ -208,7 +208,7 @@ def fetch_reviews(
                 "parent_id": post.get("parent"),
                 "likes": post.get("likes", 0),
             })
-            logger.info(
+            logger.debug(
                 "Got new review created at %s for course %s ",
                 created.isoformat(), course)
 
